@@ -1,0 +1,159 @@
+/* Website Background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf6ed;
+    color: #454545;
+    margin: 0;
+}
+
+/* Header Design */
+header {
+    background-color: #f5e6ac;
+    color: #454545;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 5px solid #d6d6d6;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #e5e5e5;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: #454545;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9b7935;
+}
+
+/* Content Section */
+section {
+    background-color: #fffdfa;
+    margin: 25px;
+    padding: 25px;
+    border: 1px solid #d6d6d6;
+    border-radius: 10px;
+}
+
+/* Heading */
+h2 {
+    color: #777777;
+    text-align: center;
+}
+
+/* Cafeteria Banner */
+.banner {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Food Menu Layout */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Food Card */
+.food {
+    width: 250px;
+    background-color: #fff3cd;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid #d6d6d6;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #e5e5e5;
+}
+
+/* Food Picture */
+.food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Food Price */
+.price {
+    color: #777777;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f5e6ac;
+    color: #454545;
+}
+
+th, td {
+    border: 1px solid #d6d6d6;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #faf6ed;
+}
+
+tr:hover {
+    background-color: #fff3cd;
+}
+
+/* List Design */
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: decimal;
+}
+
+li {
+    padding: 5px;
+}
+
+/* Video Design */
+#video {
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    max-width: 700px;
+    border: 3px solid #f5e6ac;
+    border-radius: 10px;
+}
+
+/* Footer Design */
+footer {
+    background-color: #f5e6ac;
+    color: #454545;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Food Menu Layout */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
