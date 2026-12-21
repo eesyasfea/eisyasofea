@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Personal Edition |Sofea</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="jukebox.css">
+
+    <!-- GOOGLE FONTS -->
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,500&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body id="top">
+
+    <!-- FALLING STARDUST BACKGROUND -->
+
+    <div class="stardust-background" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- WEBSITE WRAPPER -->
+
+    <div class="website-wrapper">
+
+
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+        <span>SOE</span>
+        <span class="header-center">INDEPENDENT PERSONAL WEBSITE</span>
+        <span>EST. 2026 — VOL. 01</span>
+    </div>
+
+    <!-- WELCOME NOTIFICATION -->
+
+<div class="welcome-toast" id="welcomeToast">
+
+    <span class="toast-icon">◡̈</span>
+
+    <div>
+        <strong>Welcome to my little world!</strong>
+        <p>Thank you for visiting The Personal Edition.</p>
+    </div>
+
+    <button onclick="closeWelcome()" aria-label="Close notification">
+        ×
+    </button>
+
+</div>
+
+    <!-- WEBSITE TITLE / MASTHEAD -->
+
+    <header class="masthead">
+
+        <div class="masthead-decoration">
+            ───── 🜲 ─────
+        </div>
+
+        <p class="edition-label">
+            THE LIFE & STORIES OF
+        </p>
+
+        <h1>The Personal <i>Edition.</i></h1>
+
+        <p class="masthead-description">
+            A collection of memories, milestones and meaningful moments.
+        </p>
+
+    </header>
+
+    <!-- MAIN WEBSITE NAVIGATION -->
+
+<nav class="main-navigation">
+
+    <!-- LOGO -->
+    <a href="portfolio.html" class="nav-logo">
+        EISYASOFEA<span>.</span>
+        <small>PERSONAL PORTFOLIO</small>
+    </a>
+
+    <!-- NAVIGATION LINKS -->
+    <div class="nav-links">
+
+        <a href="portfolio.html" class="nav-item active">
+            HOME
+        </a>
+
+        <a href="biodata.html" class="nav-item">
+            BIODATA
+        </a>
+
+        <a href="family.html" class="nav-item">
+            FAMILY
+        </a>
+
+        <a href="education.html" class="nav-item">
+            EDUCATION
+        </a>
+
+        <a href="experience.html" class="nav-item">
+            EXPERIENCE
+        </a>
+
+        <a href="gallery.html" class="nav-item">
+            GALLERY
+        </a>
+        
+        <a href="reflection.html" class="nav-item">
+            REFLECTION
+        </a>
+
+<!-- NAVIGATION SEARCH BUTTON -->
+
+<button type="button"
+        class="nav-search-btn"
+        onclick="openWebsiteSearch()"
+        aria-label="Search website">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+    </div>
+
+    <!-- MENU DECORATION -->
+    <div class="nav-decoration">
+        ✧ 2026
+    </div>
+
+</nav>
+
+    <!-- WELCOME BANNER & DIGITAL CLOCK -->
+
+<div class="welcome-clock-row">
+
+    <!-- DIGITAL CLOCK - LEFT -->
+
+    <div class="clock-card">
+
+        <div class="digital-clock-section">
+
+            <div id="digitalClock">00:00:00</div>
+
+            <p id="clockDate">Loading date...</p>
+
+        </div>
+
+        <div class="clock-icon">
+            <i class="fa-solid fa-guitar"></i>
+        </div>
+
+    </div>
+
+    <!-- WELCOME BANNER - RIGHT -->
+
+    <div class="welcome-banner">
+
+        <span>✦</span>
+
+        <p>A LITTLE CORNER OF THE INTERNET</p>
+
+        <span>✦</span>
+
+    </div>
+
+</div>
+
+    <!-- MAIN HERO SECTION -->
+
+    <main>
+
+        <section class="hero-section">
+
+            <!-- PROFILE IMAGE AREA (LEFT) -->
+
+            <div class="hero-left">
+
+                <div class="photo-decoration">
+                    PERSONAL FILE / NO. 001
+                </div>
+
+                <div class="photo-frame">
+
+                   <img src="images/profilesofea.jpg"
+                   class="profilesofea-image hover-sound"
+     alt="Portrait of Eisya Sofea">
+
+                    <div class="photo-caption">
+                        <span>FIG. 01 — THE AUTHOR</span>
+                        <span>2026</span>
+                    </div>
+
+                </div>
+
+                <div class="photo-bottom-text">
+                    Documenting life, one chapter at a time.
+                </div>
+
+                <div class="photo-stamp">
+                    <span>ORIGINAL</span>
+                    <strong>68</strong>
+                    <span>EDITION</span>
+                </div>
+
+            </div>
+
+
+            <!-- INTRODUCTION (RIGHT) -->
+
+            <div class="hero-right">
+
+                <div class="section-label">
+                    <span>01 / THE INTRODUCTION</span>
+                    <span>✦</span>
+                </div>
+
+                <p class="small-intro">Well, hello there.</p>
+
+                <h2>
+                   Welcome in!<br>
+                    I'm <i>Sofea.</i>
+                </h2>
+
+                <div class="hero-line"></div>
+
+                <h3>Thank you for stopping by.</h3>
+
+                <p class="hero-description">
+                    Welcome to my personal website! Here’s a peek into my world
+                    of organizing data and building for the web.
+                </p>
+
+                <p class="hero-description">
+                    This website is a little collection of my personal
+                    journey, educational background, experiences and
+                    memorable moments. Through these pages, I hope
+                    you will get to know a little more about me.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="biodata.html" class="primary-button">
+                        Discover More <span>↗</span>
+                    </a>
+
+                    <a href="#directory" class="secondary-button">
+                        Explore Website ↓
+                    </a>
+
+                </div>
+
+                <div class="signature">
+                    With appreciation,<br>
+                    <span>Sofea.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+         <!-- INFORMATION STRIP -->
+
+        <section class="information-strip">
+
+            <div class="info-item">
+                <span class="info-number">01.</span>
+                <div>
+                    <p>BASED IN</p>
+                    <h4>Kuala Lumpur</h4>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="info-number">02.</span>
+                <div>
+                    <p>CURRENTLY</p>
+                    <h4>Diploma Student</h4>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="info-number">03.</span>
+                <div>
+                    <p>FIELD OF STUDY</p>
+                    <h4>Information Management</h4>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- QUOTE SECTION -->
+
+        <section class="quote-section">
+
+            <span class="quote-decoration">✳</span>
+
+            <div>
+                <p class="quote-label">A PERSONAL PHILOSOPHY</p>
+
+                <blockquote>
+                    “let them be.”
+                </blockquote>
+
+                <p class="quote-footer">
+                    LIFE GOES ON.
+                </p>
+            </div>
+
+            <span class="quote-decoration">✳</span>
+
+        </section>
+
+
+<!-- =========================================
+     LITTLE MOMENTS
+========================================= -->
+
+<section class="map-section" id="interactive-map">
+
+    <div class="collection-heading">
+
+        <p class="section-label">
+            01 / LITTLE MOMENTS
+        </p>
+
+        <h2>Life in <i>little snapshots.</i></h2>
+
+        <p>
+            A little collection of moments, places
+            and things that make me, me.
+        </p>
+
+    </div>
+
+    <div class="map-visual-layout">
+
+    <!-- LEFT DECORATION -->
+
+    <div class="map-side map-side-left" aria-hidden="true">
+
+        <div class="map-side-text">
+            <h3>From my camera roll.</h3>
+            <span>PHOTO COLLECTION / 2026</span>
+        </div>
+
+    </div>
+
+    <!-- MAIN IMAGE -->
+
+    <div class="map-frame">
+
+        <div class="map-image-container">
+
+            <img
+                src="images/personal-map.jpg"
+                alt="A collage of my favourite memories"
+                class="personal-map"
+            >
+
+        </div>
+
+        <p class="map-caption">
+            LITTLE THINGS WORTH KEEPING ♡
+        </p>
+
+    </div>
+
+    <!-- RIGHT DECORATION -->
+
+    <div class="map-side map-side-right" aria-hidden="true">
+
+        <div class="map-side-text">
+            <h3>In no particular order.</h3>
+            <span>THE PERSONAL EDITION</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+     SOE GUITAR PICK DIRECTORY
+====================================== -->
+
+<section class="soe-directory" id="directory">
+
+    <!-- SECTION HEADER -->
+
+    <div class="soe-directory-header">
+
+        <span>02 / THE PERSONAL PICK COLLECTION</span>
+
+        <span>EST. 2026</span>
+
+    </div>
+
+
+    <!-- DIRECTORY TITLE -->
+
+    <div class="soe-directory-title">
+
+        <h2>Go ahead, <i>take your pick.</i></h2>
+
+        <p>SIX STRINGS. SIX PICKS. SIX STORIES.</p>
+
+    </div>
+
+
+    <!-- GUITAR PICK COLLECTION -->
+
+    <div class="soe-pick-stage">
+
+        <!-- BACKGROUND GUITAR STRINGS -->
+
+        <div class="soe-guitar-strings" aria-hidden="true">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+
+        <!-- DECORATIVE DOODLES -->
+
+        <span class="soe-doodle doodle-one">♫</span>
+        <span class="soe-doodle doodle-two">✧</span>
+        <span class="soe-doodle doodle-three">✦</span>
+        <span class="soe-doodle doodle-four">♪</span>
+
+
+        <!-- PICK GRID -->
+
+<div class="soe-pick-grid">
+
+    <!-- 01 / BIODATA -->
+
+    <a href="biodata.html"
+       class="soe-pick pick-biodata soe-pick-flip"
+       aria-label="Explore Biodata">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">01 / SOE</span>
+
+                <h3>Biodata</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/biodata.jpg" alt="Biodata">
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <!-- 02 / FAMILY -->
+
+    <a href="family.html"
+       class="soe-pick pick-family soe-pick-flip"
+       aria-label="Explore Family">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">02 / SOE</span>
+
+                <h3>Family</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/family.jpg" alt="Family">
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <!-- 03 / EDUCATION -->
+
+    <a href="education.html"
+       class="soe-pick pick-education soe-pick-flip"
+       aria-label="Explore Education">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">03 / SOE</span>
+
+                <h3>Education</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/education.jpg" alt="Education">
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <!-- 04 / EXPERIENCE -->
+
+    <a href="experience.html"
+       class="soe-pick pick-experience soe-pick-flip"
+       aria-label="Explore Experience">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">04 / SOE</span>
+
+                <h3>Experience</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/experience.jpg" alt="Experience">
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <!-- 05 / GALLERY -->
+
+    <a href="gallery.html"
+       class="soe-pick pick-gallery soe-pick-flip"
+       aria-label="Explore Gallery">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">05 / SOE</span>
+
+                <h3>Gallery</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/gallery.jpg" alt="Gallery">
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <!-- 06 / REFLECTION -->
+
+    <a href="reflection.html"
+       class="soe-pick pick-reflection soe-pick-flip"
+       aria-label="Explore Reflection">
+
+        <div class="soe-flip-inner">
+
+            <div class="soe-flip-front">
+
+                <span class="soe-flip-number">06 / SOE</span>
+
+                <h3>Reflection</h3>
+
+                <span class="soe-flip-star">
+                    <i class="fa-solid fa-guitar"></i>
+                </span>
+
+            </div>
+
+            <div class="soe-flip-back">
+                <img src="images/reflection.jpg" alt="Reflection">
+            </div>
+
+        </div>
+
+    </a>
+
+</div>
+</div>
+
+    <!-- HANDWRITTEN NOTES -->
+
+    <div class="soe-pick-notes">
+
+        <span>pick one</span>
+
+        <span>or all six.</span>
+
+    </div>
+
+
+    <!-- DIRECTORY FOOTER -->
+
+    <div class="soe-directory-footer">
+
+        <span>SOE ✦ CUSTOM PICK SERIES</span>
+
+        <span>VOL. 01 — 2026</span>
+
+    </div>
+
+</section>
+
+        
+     <!-- CLOSING SECTION -->
+
+        <section class="closing-section">
+
+            <p class="section-label">A NOTE FROM THE AUTHOR</p>
+
+            <h2>Explore more <i> about my page~</i></h2>
+
+            <p>
+                Every page holds a different part of my story.
+                Feel free to explore, stay a little longer,
+                and discover the moments that make this journey meaningful.
+            </p>
+            </section>
+            </main>
+
+            <!-- STANDARD WEBSITE FOOTER -->
+
+<footer class="compact-footer">
+
+    <div class="cf-top">
+
+        <div class="cf-brand">
+
+            <h2>The Personal <i>Edition.</i></h2>
+
+<p>Created and maintained by Sofea.</p>
+
+        </div>
+
+        <div class="cf-footer-links">
+
+            <a href="gallery.html#contact" class="cf-contact">
+                Contact Me ↗
+            </a>
+
+            <a href="#top" class="cf-back-top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="cf-bottom">
+
+        <p>
+            &copy; 2026 eisyasofea. All Rights Reserved.
+        </p>
+
+        <div class="cf-dates">
+
+            <p>Date created:
+                <span class="date-created"></span>
+            </p>
+
+            <p>Last updated:
+                <span class="last-updated"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</div>
+<!-- END OF WEBSITE WRAPPER -->
+
+<script src="script.js"></script>
+<script src="navigation.js"></script>
+
+</body>
+</html>
